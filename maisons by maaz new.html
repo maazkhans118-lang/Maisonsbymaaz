@@ -1,0 +1,1998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MAISONS BY MAAZ | Fine Fragrance</title>
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Georgia,"Times New Roman",serif;
+    background:#f4efe7;
+    color:#171513;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    font-family:Arial,sans-serif;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    min-height:76px;
+    padding:18px 7%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:rgba(244,239,231,.96);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid #d8cec0;
+}
+
+.logo{
+    font-size:19px;
+    font-weight:bold;
+    letter-spacing:5px;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    font-family:Arial,sans-serif;
+    font-size:10px;
+    letter-spacing:2px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#a27b43;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:calc(100vh - 76px);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:80px 20px;
+    background:
+        radial-gradient(circle at 50% 40%,#fffdf9 0%,#f5eee4 48%,#ded2c2 100%);
+}
+
+.hero-content{
+    max-width:950px;
+}
+
+.hero-label{
+    font-family:Arial,sans-serif;
+    font-size:9px;
+    letter-spacing:6px;
+    color:#a17c49;
+    margin-bottom:25px;
+}
+
+.hero h1{
+    font-size:clamp(48px,9vw,105px);
+    font-weight:normal;
+    line-height:1;
+    letter-spacing:12px;
+}
+
+.hero-line{
+    width:90px;
+    height:1px;
+    background:#a17c49;
+    margin:34px auto;
+}
+
+.hero p{
+    font-size:19px;
+    color:#625d56;
+    font-style:italic;
+}
+
+.hero-button{
+    display:inline-block;
+    margin-top:40px;
+    padding:17px 38px;
+    background:#171513;
+    color:#fff;
+    font-family:Arial,sans-serif;
+    font-size:10px;
+    letter-spacing:3px;
+    transition:.3s;
+}
+
+.hero-button:hover{
+    background:#a17c49;
+    transform:translateY(-3px);
+}
+
+/* ================= INTRO ================= */
+
+.intro{
+    padding:110px 20px;
+    text-align:center;
+    background:#171513;
+    color:#f5efe7;
+}
+
+.intro-inner{
+    max-width:780px;
+    margin:auto;
+}
+
+.section-label{
+    font-family:Arial,sans-serif;
+    font-size:9px;
+    letter-spacing:5px;
+    color:#b49669;
+    margin-bottom:22px;
+}
+
+.intro h2{
+    font-size:clamp(32px,5vw,55px);
+    font-weight:normal;
+    line-height:1.2;
+    margin-bottom:28px;
+}
+
+.intro p:last-child{
+    color:#c4bdb3;
+    font-size:17px;
+    line-height:1.9;
+}
+
+/* ================= COLLECTION ================= */
+
+.collection{
+    padding:110px 7%;
+    background:#f4efe7;
+}
+
+.collection-heading{
+    text-align:center;
+    margin-bottom:65px;
+}
+
+.collection-heading h2{
+    font-size:clamp(32px,5vw,55px);
+    font-weight:normal;
+    letter-spacing:5px;
+}
+
+.collection-heading p:last-child{
+    margin-top:15px;
+    color:#756e65;
+    font-style:italic;
+}
+
+.products{
+    max-width:1250px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:28px;
+}
+
+/* ================= CARD ================= */
+
+.product-card{
+    background:#fffdf9;
+    border:1px solid #ddd3c6;
+    padding:15px;
+    transition:.45s;
+}
+
+.product-card:hover{
+    transform:translateY(-9px);
+    box-shadow:0 25px 55px rgba(25,20,15,.15);
+}
+
+.product-visual{
+    height:430px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    overflow:hidden;
+    background:
+        radial-gradient(circle at center,#faf4e9,#ddd0c0);
+}
+
+/* subtle floor shadow */
+
+.product-visual:after{
+    content:"";
+    position:absolute;
+    bottom:48px;
+    width:190px;
+    height:25px;
+    border-radius:50%;
+    background:rgba(0,0,0,.18);
+    filter:blur(13px);
+}
+
+/* ================= BOTTLE ================= */
+
+/* ================= PREMIUM BOTTLE ================= */
+
+.bottle{
+    position:relative;
+    width:150px;
+    height:245px;
+
+    border-radius:
+        14px 14px 28px 28px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    z-index:2;
+
+    background:
+        linear-gradient(
+            90deg,
+            #020202 0%,
+            #11100e 12%,
+            #34302a 30%,
+            #62594b 48%,
+            #27231f 67%,
+            #0d0c0b 88%,
+            #020202 100%
+        );
+
+    border:
+        1px solid rgba(255,255,255,.08);
+
+    box-shadow:
+        0 35px 45px rgba(0,0,0,.38),
+        0 8px 12px rgba(0,0,0,.2),
+        inset 8px 0 18px rgba(255,255,255,.08),
+        inset -10px 0 20px rgba(0,0,0,.5);
+}
+
+
+/* Glass reflection */
+
+.bottle:after{
+    content:"";
+
+    position:absolute;
+
+    top:14px;
+    left:13px;
+
+    width:18px;
+    height:205px;
+
+    border-radius:30px;
+
+    background:
+        linear-gradient(
+            180deg,
+            transparent,
+            rgba(255,255,255,.20),
+            rgba(255,255,255,.04),
+            transparent
+        );
+
+    transform:rotate(4deg);
+
+    filter:blur(.5px);
+}
+
+
+/* Metallic cap */
+
+.bottle:before{
+    content:"";
+
+    position:absolute;
+
+    top:-70px;
+
+    width:76px;
+    height:55px;
+
+    border-radius:
+        6px 6px 2px 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #080706 0%,
+            #4d3d29 15%,
+            #b18a50 35%,
+            #e0c184 50%,
+            #a27b45 67%,
+            #453521 85%,
+            #080706 100%
+        );
+
+    border:
+        1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+        0 7px 12px rgba(0,0,0,.35),
+        inset 0 2px 3px rgba(255,255,255,.25);
+}
+
+
+/* Bottle neck */
+
+.bottle .bottle-neck{
+    position:absolute;
+
+    top:-25px;
+
+    width:72px;
+    height:30px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #090807,
+            #3c3022,
+            #8e7047,
+            #3c3022,
+            #090807
+        );
+
+    border-radius:
+        3px 3px 0 0;
+}
+
+
+/* Premium base */
+
+.bottle{
+    border-bottom:
+        4px solid rgba(184,151,96,.28);
+}
+
+
+/* ================= NOIR ================= */
+
+.bottle:not(.elite-bottle):not(.oud-bottle){
+
+    background:
+        linear-gradient(
+            90deg,
+            #020202,
+            #0b0b0a 15%,
+            #272522 35%,
+            #4a453c 50%,
+            #201e1b 70%,
+            #050505 100%
+        );
+}
+
+
+/* ================= ELITE ================= */
+
+.elite-bottle{
+
+    background:
+        linear-gradient(
+            90deg,
+            #735d3f 0%,
+            #b59a72 15%,
+            #e4d2b5 35%,
+            #fff4df 50%,
+            #d2b990 67%,
+            #92744d 85%,
+            #5c492f 100%
+        ) !important;
+
+    box-shadow:
+        0 35px 45px rgba(0,0,0,.25),
+        inset 9px 0 20px rgba(255,255,255,.38),
+        inset -10px 0 20px rgba(80,55,25,.22);
+}
+
+
+/* ================= OUD ================= */
+
+.oud-bottle{
+
+    background:
+        linear-gradient(
+            90deg,
+            #030201 0%,
+            #110a06 15%,
+            #382215 32%,
+            #714b2e 50%,
+            #422817 68%,
+            #160c06 86%,
+            #030201 100%
+        ) !important;
+
+    box-shadow:
+        0 35px 48px rgba(0,0,0,.45),
+        inset 9px 0 18px rgba(220,170,100,.07),
+        inset -10px 0 20px rgba(0,0,0,.55);
+}
+
+/* ================= LABEL ================= */
+
+.bottle-label{
+    position:relative;
+    z-index:5;
+    width:112px;
+    min-height:115px;
+    padding:17px 8px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+
+    color:#d9b97b;
+
+    border:1px solid rgba(216,184,120,.85);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(8,7,6,.96),
+            rgba(25,21,17,.88)
+        );
+
+    box-shadow:
+        inset 0 0 0 3px rgba(216,184,120,.08),
+        0 8px 18px rgba(0,0,0,.3);
+}
+
+.bottle-label small{
+    font-family:Arial,sans-serif;
+    font-size:6px;
+    letter-spacing:3px;
+}
+
+.bottle-label strong{
+    display:block;
+    margin:7px 0 4px;
+    font-size:19px;
+    font-weight:normal;
+    letter-spacing:4px;
+}
+
+.bottle-label span{
+    font-family:Arial,sans-serif;
+    font-size:6px;
+    letter-spacing:2px;
+}
+
+/* ================= ELITE BOTTLE ================= */
+
+.elite-bottle{
+    background:
+        linear-gradient(
+            90deg,
+            #806846,
+            #d3bea0 20%,
+            #f2e5d1 50%,
+            #c3a883 80%,
+            #786143
+        );
+
+    box-shadow:
+        0 30px 45px rgba(0,0,0,.25),
+        inset 8px 0 17px rgba(255,255,255,.3);
+}
+
+.elite-bottle .bottle-label{
+    color:#4b3b28;
+    background:rgba(247,239,225,.95);
+    border-color:#a27b43;
+}
+
+/* ================= OUD ================= */
+
+.oud-bottle{
+    background:
+        linear-gradient(
+            90deg,
+            #050302,
+            #24170f 18%,
+            #68472d 50%,
+            #28180e 82%,
+            #050302
+        );
+}
+
+.oud-bottle .bottle-label{
+    background:rgba(31,18,10,.94);
+    color:#dfbc78;
+}
+
+/* ================= INFO ================= */
+
+.product-info{
+    padding:28px 10px 22px;
+    text-align:center;
+}
+
+.product-number{
+    font-family:Arial,sans-serif;
+    font-size:9px;
+    letter-spacing:3px;
+    color:#9d835e;
+}
+
+.product-info h3{
+    margin-top:12px;
+    font-size:25px;
+    letter-spacing:4px;
+    font-weight:normal;
+}
+
+.product-size{
+    margin-top:12px;
+    font-family:Arial,sans-serif;
+    font-size:10px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:#a17b46;
+}
+
+.product-description{
+    max-width:340px;
+    margin:17px auto 0;
+    font-family:Arial,sans-serif;
+    font-size:12px;
+    line-height:1.8;
+    color:#625d56;
+}
+
+.fragrance-notes{
+    margin:18px auto 0;
+    max-width:340px;
+    padding-top:15px;
+    border-top:1px solid #e1d8cb;
+    font-family:Arial,sans-serif;
+    font-size:10px;
+    line-height:1.7;
+    letter-spacing:.4px;
+    color:#8b704b;
+}
+
+.price{
+    display:block;
+    margin:20px 0;
+    font-family:Arial,sans-serif;
+    font-size:14px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.shop-button{
+    padding:13px 28px;
+    border:1px solid #171513;
+    background:transparent;
+    cursor:pointer;
+    font-size:10px;
+    letter-spacing:2px;
+    transition:.3s;
+}
+
+.shop-button:hover{
+    background:#171513;
+    color:white;
+}
+
+/* ================= CART ================= */
+
+.cart{
+    padding:110px 20px;
+    background:#171513;
+    color:white;
+    text-align:center;
+}
+
+.cart h2{
+    font-size:45px;
+    font-weight:normal;
+    letter-spacing:5px;
+    margin-bottom:50px;
+}
+
+.cart-box{
+    max-width:850px;
+    margin:auto;
+    padding:40px;
+    background:#24211d;
+    border:1px solid #4b443b;
+}
+
+.cart-items{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+
+.empty-cart{
+    padding:30px;
+    color:#aaa39a;
+    font-style:italic;
+}
+
+.cart-item{
+    display:grid;
+    grid-template-columns:1fr auto auto auto;
+    align-items:center;
+    gap:20px;
+    padding:18px;
+    background:#302c27;
+    text-align:left;
+}
+
+.cart-item-name{
+    letter-spacing:2px;
+}
+
+.cart-item-price{
+    color:#d4b77d;
+    font-family:Arial,sans-serif;
+}
+
+.item-quantity{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.item-quantity button{
+    width:30px;
+    height:30px;
+    border:1px solid #b69a68;
+    background:transparent;
+    color:white;
+    cursor:pointer;
+}
+
+.remove-item{
+    border:none;
+    background:transparent;
+    color:#aaa39a;
+    cursor:pointer;
+    font-size:10px;
+}
+
+.remove-item:hover{
+    color:white;
+}
+
+.cart-total-box{
+    border-top:1px solid #4b443a;
+    padding-top:25px;
+    margin-top:25px;
+}
+
+.cart-total{
+    font-size:24px;
+    margin-bottom:25px;
+}
+
+.checkout-button{
+    padding:16px 30px;
+    border:1px solid #b69a68;
+    background:#b69a68;
+    color:#171513;
+    cursor:pointer;
+    font-size:10px;
+    letter-spacing:2px;
+}
+
+.checkout-button:hover{
+    background:#d1b988;
+}
+
+/* ================= CHECKOUT ================= */
+
+.checkout-form{
+    display:none;
+    margin-top:40px;
+    padding:35px;
+    background:#f5f0e8;
+    color:#171513;
+    text-align:left;
+}
+
+.checkout-form h2{
+    text-align:center;
+    font-size:28px;
+    letter-spacing:4px;
+    margin-bottom:30px;
+}
+
+.checkout-form input,
+.checkout-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #d1c7b9;
+    background:white;
+    font-family:Arial,sans-serif;
+    outline:none;
+}
+
+.checkout-form textarea{
+    height:120px;
+    resize:vertical;
+}
+
+.order-summary{
+    padding:20px;
+    margin:15px 0 20px;
+    background:white;
+}
+
+.order-summary h3{
+    font-size:14px;
+    letter-spacing:2px;
+    margin-bottom:15px;
+}
+
+#placeOrderButton{
+    width:100%;
+    padding:17px;
+    border:none;
+    background:#171513;
+    color:white;
+    cursor:pointer;
+    font-size:10px;
+    letter-spacing:3px;
+}
+
+#placeOrderButton:hover{
+    background:#a17b43;
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+    padding:120px 20px;
+    text-align:center;
+    background:#f4efe7;
+}
+
+.about-inner{
+    max-width:760px;
+    margin:auto;
+}
+
+.about h2{
+    font-size:45px;
+    font-weight:normal;
+    letter-spacing:4px;
+    margin-bottom:30px;
+}
+
+.about p:last-child{
+    color:#6d675f;
+    line-height:1.9;
+    font-size:17px;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    padding:70px 20px 30px;
+    background:#0c0b0a;
+    color:white;
+    text-align:center;
+}
+
+.footer-logo{
+    font-size:21px;
+    letter-spacing:5px;
+    margin-bottom:20px;
+}
+
+footer p{
+    color:#77736d;
+    font-family:Arial,sans-serif;
+    font-size:11px;
+}
+
+.copyright{
+    margin-top:35px;
+}
+
+/* ================= WHATSAPP ================= */
+
+.whatsapp{
+    position:fixed;
+    right:22px;
+    bottom:22px;
+    z-index:9999;
+    padding:14px 21px;
+    background:#171513;
+    color:white;
+    border:1px solid #b69a68;
+    border-radius:30px;
+    font-family:Arial,sans-serif;
+    font-size:10px;
+    letter-spacing:1px;
+    box-shadow:0 8px 25px rgba(0,0,0,.25);
+}
+
+.whatsapp:hover{
+    background:#a17b43;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:850px){
+
+    header{
+        flex-direction:column;
+        gap:18px;
+    }
+
+    .products{
+        grid-template-columns:1fr;
+        max-width:470px;
+    }
+
+    .cart-item{
+        grid-template-columns:1fr auto;
+    }
+
+    .item-quantity{
+        justify-content:flex-end;
+    }
+}
+
+@media(max-width:500px){
+
+    header{
+        padding:16px 15px;
+    }
+
+    .logo{
+        font-size:16px;
+        letter-spacing:3px;
+    }
+
+    nav{
+        gap:14px;
+    }
+
+    nav a{
+        font-size:8px;
+    }
+
+    .hero{
+        padding:60px 15px;
+    }
+
+    .hero h1{
+        font-size:40px;
+        letter-spacing:5px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .collection{
+        padding:80px 15px;
+    }
+
+    .product-visual{
+        height:370px;
+    }
+
+    .cart-box{
+        padding:25px 15px;
+    }
+
+    .checkout-form{
+        padding:25px 15px;
+    }
+
+    .whatsapp{
+        right:15px;
+        bottom:15px;
+    }
+}
+/* =========================
+   DELIVERY & PAYMENT
+========================= */
+
+.delivery-payment{
+
+    max-width:800px;
+
+    margin:
+        35px auto 0;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:15px;
+}
+
+.delivery-payment-item{
+
+    padding:22px 18px;
+
+    background:#24211d;
+
+    border:
+        1px solid #4b443a;
+
+    text-align:center;
+
+    transition:.3s;
+}
+
+.delivery-payment-item:hover{
+
+    transform:translateY(-4px);
+
+    border-color:#b69a68;
+}
+
+.dp-icon{
+
+    display:block;
+
+    margin-bottom:12px;
+
+    color:#c5a86e;
+
+    font-size:18px;
+}
+
+.delivery-payment-item h4{
+
+    margin-bottom:10px;
+
+    color:#d4b77d;
+
+    font-family:Arial,sans-serif;
+
+    font-size:10px;
+
+    letter-spacing:2px;
+}
+
+.delivery-payment-item p{
+
+    color:#aaa39a;
+
+    font-family:Arial,sans-serif;
+
+    font-size:11px;
+
+    line-height:1.7;
+}
+
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+    .delivery-payment{
+
+        grid-template-columns:1fr;
+
+        margin-top:25px;
+    }
+
+    .delivery-payment-item{
+
+        padding:20px 16px;
+    }
+
+}
+/* =========================
+   SOCIAL SECTION
+========================= */
+
+.social-section{
+
+    padding:
+        110px 20px;
+
+    text-align:center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e8dfd2,
+            #f8f4ed,
+            #ddd1c1
+        );
+}
+
+.social-section h2{
+
+    margin-top:5px;
+
+    font-size:
+        clamp(32px,5vw,52px);
+
+    font-weight:normal;
+
+    letter-spacing:5px;
+}
+
+.social-text{
+
+    max-width:550px;
+
+    margin:
+        20px auto 30px;
+
+    color:#6d675e;
+
+    font-size:16px;
+
+    line-height:1.8;
+}
+
+.instagram-button{
+
+    display:inline-block;
+
+    padding:
+        15px 30px;
+
+    border:
+        1px solid #171512;
+
+    background:#171512;
+
+    color:white;
+
+    font-family:Arial,sans-serif;
+
+    font-size:9px;
+
+    letter-spacing:3px;
+
+    transition:.3s;
+}
+
+.instagram-button:hover{
+
+    background:#9d7b45;
+
+    border-color:#9d7b45;
+
+    transform:translateY(-3px);
+}
+
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+    .social-section{
+
+        padding:
+            80px 20px;
+    }
+
+    .social-section h2{
+
+        font-size:30px;
+
+        letter-spacing:3px;
+    }
+
+    .social-text{
+
+        font-size:14px;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<a href="#" class="logo">MAISONS BY MAAZ</a>
+
+<nav>
+<a href="#">HOME</a>
+<a href="#collection">COLLECTION</a>
+<a href="#cart">CART</a>
+<a href="#about">ABOUT</a>
+</nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<p class="hero-label">A HOUSE OF FINE FRAGRANCE</p>
+<p style="margin-top:15px;">
+WhatsApp: +92 349 2659807
+</p>
+
+<p style="margin-top:10px;">
+Orders &amp; Customer Support
+</p>
+
+<h1>
+MAISONS<br>
+BY MAAZ
+</h1>
+
+<div class="hero-line"></div>
+
+<p>
+Fragrance is the invisible signature of elegance.
+</p>
+
+<a href="#collection" class="hero-button">
+DISCOVER THE COLLECTION
+</a>
+
+</div>
+
+</section>
+
+
+<!-- INTRO -->
+
+<section class="intro">
+
+<div class="intro-inner">
+
+<p class="section-label">THE MAISON</p>
+
+<h2>
+Crafted for those<br>
+who leave an impression.
+</h2>
+
+<p>
+Maisons by Maaz creates fragrances with character,
+depth and timeless elegance. Every scent is designed
+to become a part of your identity.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- COLLECTION -->
+
+<section class="collection" id="collection">
+
+<div class="collection-heading">
+
+<p class="section-label">THE COLLECTION</p>
+
+<h2>SIGNATURE FRAGRANCES</h2>
+
+<p>Three expressions. One Maison.</p>
+
+</div>
+
+
+<div class="products">
+
+
+<!-- NOIR -->
+
+<div class="product-card">
+
+<div class="product-visual">
+
+<div class="bottle">
+
+<div class="bottle-label">
+
+<small>MAISONS</small>
+
+<strong>MAAZ</strong>
+
+<span>NOIR</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="product-info">
+
+<span class="product-number">01</span>
+
+<h3>MAAZ NOIR</h3>
+
+<p class="product-size">
+100ml Eau de Parfum
+</p>
+
+<p class="product-description">
+A deep and sophisticated fragrance crafted
+for evening moments. Rich leather, warm amber
+and smooth sandalwood create a mysterious,
+confident and unforgettable signature.
+</p>
+
+<p class="fragrance-notes">
+Top: Bergamot · Black Pepper<br>
+Heart: Leather · Amber<br>
+Base: Sandalwood · Musk
+</p>
+
+<span class="price">Rs. 5,500</span>
+
+<button class="shop-button" onclick="addToCart('noir')">
+ADD TO CART
+</button>
+
+</div>
+
+</div>
+
+
+<!-- ELITE -->
+
+<div class="product-card">
+
+<div class="product-visual">
+
+<div class="bottle elite-bottle">
+
+<div class="bottle-label">
+
+<small>MAISONS</small>
+
+<strong>MAAZ</strong>
+
+<span>ÉLITE</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="product-info">
+
+<span class="product-number">02</span>
+
+<h3>MAAZ ÉLITE</h3>
+
+<p class="product-size">
+100ml Eau de Parfum
+</p>
+
+<p class="product-description">
+An elegant and refined composition designed
+for those who appreciate understated luxury.
+Fresh bergamot meets lavender, jasmine and
+warm vanilla for a polished signature.
+</p>
+
+<p class="fragrance-notes">
+Top: Bergamot · Lavender<br>
+Heart: Jasmine · Amber<br>
+Base: Vanilla · Cedarwood
+</p>
+
+<span class="price">Rs. 6,500</span>
+
+<button class="shop-button" onclick="addToCart('elite')">
+ADD TO CART
+</button>
+
+</div>
+
+</div>
+
+
+<!-- OUD -->
+
+<div class="product-card">
+
+<div class="product-visual">
+
+<div class="bottle oud-bottle">
+
+<div class="bottle-label">
+
+<small>MAISONS</small>
+
+<strong>MAAZ</strong>
+
+<span>OUD</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="product-info">
+
+<span class="product-number">03</span>
+
+<h3>MAAZ OUD</h3>
+
+<p class="product-size">
+100ml Eau de Parfum
+</p>
+
+<p class="product-description">
+A rich and timeless oud composition with an
+opulent blend of saffron, rose, amber and
+sandalwood. Warm, luxurious and unmistakably
+memorable.
+</p>
+
+<p class="fragrance-notes">
+Top: Saffron · Rose<br>
+Heart: Oud · Amber<br>
+Base: Vanilla · Sandalwood
+</p>
+
+<span class="price">Rs. 5,900</span>
+
+<button class="shop-button" onclick="addToCart('oud')">
+ADD TO CART
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CART -->
+
+<section class="cart" id="cart">
+
+<p class="section-label">YOUR SELECTION</p>
+
+<h2>YOUR CART</h2>
+
+<div class="cart-box">
+
+<div id="cartItems" class="cart-items">
+
+<div class="empty-cart">
+Your cart is empty.
+</div>
+
+</div>
+
+<div class="cart-total-box">
+
+<div id="cartTotal" class="cart-total">
+Total: Rs. 0
+</div>
+
+<button
+type="button"
+class="checkout-button"
+onclick="openCheckout()">
+
+PROCEED TO CHECKOUT
+
+</button>
+
+</div>
+<!-- DELIVERY & PAYMENT INFO -->
+
+<div class="delivery-payment">
+
+    <div class="delivery-payment-item">
+
+        <span class="dp-icon">✦</span>
+
+        <div>
+            <h4>DELIVERY</h4>
+
+            <p>
+                Karachi orders are delivered
+                within the available delivery
+                service area.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="delivery-payment-item">
+
+        <span class="dp-icon">✦</span>
+
+        <div>
+            <h4>PAYMENT</h4>
+
+            <p>
+                Complete your order through
+                WhatsApp and our team will
+                confirm the payment and delivery
+                details with you.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="delivery-payment-item">
+
+        <span class="dp-icon">✦</span>
+
+        <div>
+            <h4>ORDER CONFIRMATION</h4>
+
+            <p>
+                After placing your order,
+                our team will contact you
+                to confirm your order details.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- CHECKOUT -->
+
+<div id="checkoutForm" class="checkout-form">
+
+<h2>CHECKOUT</h2>
+
+<input
+type="text"
+id="customerName"
+placeholder="Your Full Name">
+
+<input
+type="tel"
+id="customerPhone"
+placeholder="Phone Number">
+
+<textarea
+id="customerAddress"
+placeholder="Delivery Address"></textarea>
+
+<div class="order-summary">
+
+<h3>ORDER SUMMARY</h3>
+
+<div id="checkoutSummary">
+Your cart is empty.
+</div>
+
+</div>
+
+<button
+type="button"
+id="placeOrderButton">
+
+PLACE ORDER VIA WHATSAPP
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOLLOW THE MAISON -->
+
+<section class="social-section">
+
+    <p class="section-label">
+        FOLLOW THE MAISON
+    </p>
+
+    <h2>
+        THE WORLD OF MAAZ
+    </h2>
+
+    <p class="social-text">
+        Discover new fragrances, stories and
+        moments from Maisons by Maaz.
+    </p>
+
+    <a
+        href="https://www.instagram.com/"
+        target="_blank"
+        class="instagram-button">
+
+        FOLLOW ON INSTAGRAM
+
+    </a>
+
+</section>
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<div class="about-inner">
+
+<p class="section-label">OUR PHILOSOPHY</p>
+
+<h2>More than a fragrance.</h2>
+
+<p>
+Maisons by Maaz is built around the belief that
+fragrance should be personal. It should stay with
+you, become part of your memories and leave an
+impression long after you have left the room.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-logo">
+MAISONS BY MAAZ
+</div>
+
+<p>A HOUSE OF FINE FRAGRANCE</p>
+<footer>
+
+<div class="footer-logo">
+MAISONS BY MAAZ
+</div>
+
+<p>
+A HOUSE OF FINE FRAGRANCE
+</p>
+
+<p style="margin-top:15px;">
+WhatsApp: +92 349 2659807
+</p>
+
+<p style="margin-top:10px;">
+Orders &amp; Customer Support
+</p>
+
+<p class="copyright">
+© 2026 MAISONS BY MAAZ · ALL RIGHTS RESERVED
+</p>
+
+</footer>
+
+
+<p class="copyright">
+© 2026 MAISONS BY MAAZ · ALL RIGHTS RESERVED
+</p>
+
+</footer>
+
+
+<!-- WHATSAPP -->
+
+<a
+href="https://wa.me/923492659807"
+class="whatsapp"
+target="_blank">
+
+WHATSAPP
+
+</a>
+
+
+<script>
+
+/* ================= PRODUCTS ================= */
+
+const products = {
+
+    noir:{
+        name:"MAAZ NOIR",
+        price:5500
+    },
+
+    elite:{
+        name:"MAAZ ÉLITE",
+        price:6500
+    },
+
+    oud:{
+        name:"MAAZ OUD",
+        price:5900
+    }
+
+};
+
+
+/* ================= CART ================= */
+
+let cart=[];
+
+
+/* ================= ADD TO CART ================= */
+
+function addToCart(productKey){
+
+    const product=products[productKey];
+
+    if(!product){
+        alert("Product not found.");
+        return;
+    }
+
+    const existing=cart.find(
+        item=>item.key===productKey
+    );
+
+    if(existing){
+        existing.quantity++;
+    }
+    else{
+        cart.push({
+            key:productKey,
+            name:product.name,
+            price:product.price,
+            quantity:1
+        });
+    }
+
+    updateCart();
+
+    document
+        .getElementById("cart")
+        .scrollIntoView({
+            behavior:"smooth"
+        });
+}
+
+
+/* ================= UPDATE CART ================= */
+
+function updateCart(){
+
+    const cartItems=
+        document.getElementById("cartItems");
+
+    const cartTotal=
+        document.getElementById("cartTotal");
+
+    cartItems.innerHTML="";
+
+    if(cart.length===0){
+
+        cartItems.innerHTML=
+            '<div class="empty-cart">Your cart is empty.</div>';
+
+        cartTotal.textContent="Total: Rs. 0";
+
+        updateCheckoutSummary();
+
+        return;
+    }
+
+    let total=0;
+
+    cart.forEach((item,index)=>{
+
+        const itemTotal=
+            item.price*item.quantity;
+
+        total+=itemTotal;
+
+        const div=
+            document.createElement("div");
+
+        div.className="cart-item";
+
+        div.innerHTML=`
+
+        <div class="cart-item-name">
+            ${item.name}
+        </div>
+
+        <div class="cart-item-price">
+            Rs. ${itemTotal.toLocaleString()}
+        </div>
+
+        <div class="item-quantity">
+
+            <button onclick="changeQuantity(${index},-1)">
+                −
+            </button>
+
+            <span>${item.quantity}</span>
+
+            <button onclick="changeQuantity(${index},1)">
+                +
+            </button>
+
+        </div>
+
+        <button
+            class="remove-item"
+            onclick="removeItem(${index})">
+            REMOVE
+        </button>
+
+        `;
+
+        cartItems.appendChild(div);
+
+    });
+
+    cartTotal.textContent=
+        "Total: Rs. "+total.toLocaleString();
+
+    updateCheckoutSummary();
+}
+
+
+/* ================= QUANTITY ================= */
+
+function changeQuantity(index,change){
+
+    if(!cart[index]){
+        return;
+    }
+
+    cart[index].quantity+=change;
+
+    if(cart[index].quantity<=0){
+        cart.splice(index,1);
+    }
+
+    updateCart();
+}
+
+
+/* ================= REMOVE ================= */
+
+function removeItem(index){
+
+    cart.splice(index,1);
+
+    updateCart();
+}
+
+
+/* ================= CHECKOUT ================= */
+
+function openCheckout(){
+
+    if(cart.length===0){
+
+        alert(
+            "Please add a fragrance to your cart first."
+        );
+
+        return;
+    }
+
+    const form=
+        document.getElementById("checkoutForm");
+
+    form.style.display="block";
+
+    updateCheckoutSummary();
+
+    form.scrollIntoView({
+        behavior:"smooth"
+    });
+}
+
+
+/* ================= SUMMARY ================= */
+
+function updateCheckoutSummary(){
+
+    const summary=
+        document.getElementById("checkoutSummary");
+
+    if(cart.length===0){
+
+        summary.innerHTML=
+            "Your cart is empty.";
+
+        return;
+    }
+
+    let html="";
+    let total=0;
+
+    cart.forEach(item=>{
+
+        const itemTotal=
+            item.price*item.quantity;
+
+        total+=itemTotal;
+
+        html+=`
+
+        <p style="margin:8px 0;">
+
+            ${item.name}
+            × ${item.quantity}
+
+            —
+            Rs.
+            ${itemTotal.toLocaleString()}
+
+        </p>
+
+        `;
+
+    });
+
+    html+=`
+
+        <hr style="margin:15px 0;">
+
+        <p>
+            <strong>
+                Total:
+                Rs. ${total.toLocaleString()}
+            </strong>
+        </p>
+
+    `;
+
+    summary.innerHTML=html;
+}
+
+
+/* ================= WHATSAPP ORDER ================= */
+
+document
+.getElementById("placeOrderButton")
+.addEventListener("click",function(){
+
+    if(cart.length===0){
+
+        alert("Your cart is empty.");
+
+        return;
+    }
+
+    const name=
+        document
+        .getElementById("customerName")
+        .value
+        .trim();
+
+    const phone=
+        document
+        .getElementById("customerPhone")
+        .value
+        .trim();
+
+    const address=
+        document
+        .getElementById("customerAddress")
+        .value
+        .trim();
+
+    if(!name || !phone || !address){
+
+        alert(
+            "Please fill in your name, phone number and delivery address."
+        );
+
+        return;
+    }
+
+    let message=
+        "NEW ORDER - MAISONS BY MAAZ\n\n";
+
+    message+=
+        "Customer Name: "+
+        name+
+        "\n";
+
+    message+=
+        "Phone: "+
+        phone+
+        "\n";
+
+    message+=
+        "Address: "+
+        address+
+        "\n\n";
+
+    message+=
+        "ORDER DETAILS\n";
+
+    message+=
+        "--------------------\n";
+
+    let total=0;
+
+    cart.forEach(item=>{
+
+        const itemTotal=
+            item.price*item.quantity;
+
+        total+=itemTotal;
+
+        message+=
+            item.name+
+            " × "+
+            item.quantity+
+            " = Rs. "+
+            itemTotal.toLocaleString()+
+            "\n";
+
+    });
+
+    message+=
+        "\nTOTAL: Rs. "+
+        total.toLocaleString();
+
+
+    const whatsappNumber=
+        "923492659807";
+
+    const whatsappURL=
+        "https://wa.me/"+
+        whatsappNumber+
+        "?text="+
+        encodeURIComponent(message);
+
+    window.open(
+        whatsappURL,
+        "_blank"
+    );
+    alert(
+    "Thank you! Your order details have been sent to WhatsApp. Our team will contact you shortly to confirm your order."
+);
+
+});
+
+</script>
+
+</body>
+</html>
